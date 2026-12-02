@@ -7,7 +7,7 @@ SORTIE = DOSSIER / "BaliseAndran_GTTS.mp3"
 BRUT = DOSSIER / "brut_gtts.mp3"
 TMP = DOSSIER / "tmp_gtts.wav"
 
-PHRASE = "Balise de l'Andran, sud ouest, 12 kilomètres heure, 25 maximum."
+PHRASE = "Balise de l'Andran, sud est, 7 kilomètres heure, 10 maximum."
 
 gTTS(text=PHRASE, lang="fr").save(str(BRUT))
 subprocess.run(["ffmpeg", "-y", "-i", str(BRUT), "-af", "adelay=500:all=1", str(TMP)], check=True)
