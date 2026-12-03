@@ -8,7 +8,7 @@ TMP.mkdir(exist_ok=True)
 SORTIE = DOSSIER / "directions_16.mp3"
 
 DIRECTIONS = ["nord", "nord-nord-est", "nord-est", "est-nord-est",
-              "est", "est-sud-est", "sud-est", "sud-sud-est",
+              "èst", "èst-sud-est", "sud-est", "sud-sud-est",
               "sud", "sud-sud-ouest", "sud-ouest", "ouest-sud-ouest",
               "ouest", "ouest-nord-ouest", "nord-ouest", "nord-nord-ouest"]
 
