@@ -22,9 +22,9 @@ VARIANTES = [
     ("07_vent_moyen_maxi",
      "Balise de l'Andran, sud-est, vent moyen 7, maximum 10 kilomètres heure."),
     ("08_nord_nord_est",
-     "Balise de l'Andran, nord nord est, 12 kilomètres heure, 25 maximum."),
+     "Balise de l'Andran, nord-nord-est, 12 kilomètres heure, 25 maximum."),
     ("09_ouest_sud_ouest",
-     "Balise de l'Andran, ouest sud ouest, 18 kilomètres heure, 32 maximum."),
+     "Balise de l'Andran, ouest-sud-ouest, 18 kilomètres heure, 32 maximum."),
     ("10_calme",
      "Balise de l'Andran, nord, 0 kilomètre heure, 3 maximum."),
 ]
