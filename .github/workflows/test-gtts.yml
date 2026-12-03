@@ -18,15 +18,13 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Installer gTTS
         run: pip install gTTS
-      - name: Générer le MP3 de test
-        run: python generer_gtts.py
+      - name: Générer les 16 directions
+        run: python generer_directions.py
       - name: Enregistrer le fichier
-        run: |
-      - name: Enregistrer les fichiers
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add variantes
-          git commit -m "Test voix gTTS variantes" || echo "Aucun changement"
+          git add directions_16.mp3
+          git commit -m "Test 16 directions" || echo "Aucun changement"
           git pull --rebase
           git push
